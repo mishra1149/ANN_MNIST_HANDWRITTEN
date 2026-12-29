@@ -19,19 +19,18 @@ image data.
 -   **Source:** Kaggle
 -   **Dataset:** MNIST Handwritten Digits
 -   **Classes:** Digits 0 to 9
--   **Dataset link:** \[Add your Kaggle dataset URL\]
 
-> Confirm the exact Kaggle dataset version and file names used in your
-> notebook.
+
+
 
 ## Technologies and Libraries
 
 -   Python
--   NumPy and Pandas (if used)
+-   NumPy and Pandas 
 -   TensorFlow
 -   Keras
--   Matplotlib (if used)
--   Scikit-learn (if used)
+-   Matplotlib 
+-   Scikit-learn 
 
 ## Workflow
 
@@ -62,11 +61,11 @@ image data.
 -   **Model:** Artificial Neural Network (ANN)
 -   **Reported accuracy:** **97.91%**
 -   **Number of classes:** 10
--   **Train-test split:** \[Add the exact split, if used\]
--   **Loss function:** \[Add the loss used\]
--   **Optimizer:** \[Add the optimizer used\]
--   **Epochs:** \[Add the number of epochs\]
--   **Validation split:** \[Add the value used\]
+-   **Train-test split:** \ 0.8 train and 0.2 test
+-   **Loss function:** \sparse_categorical_crossentropy
+-   **Optimizer:** Adam
+-   **Epochs:**  25
+-   **Validation split:** 0.2
 
 ## Key Learning
 
@@ -79,26 +78,8 @@ The broader goal was to understand the internal working of ANN models
 and build a stronger foundation for learning Forward Propagation and
 Backpropagation.
 
-## How to Run
 
-1.  Clone or download this repository.
-2.  Open the notebook (`.ipynb`) in Jupyter Notebook, Google Colab, or
-    Kaggle.
-3.  Download the dataset from the Kaggle link above and place it in the
-    path expected by the notebook.
-4.  Run the notebook cells in order.
 
-## Repository Contents
-
--   `notebook.ipynb` --- project notebook
--   `dataset.csv` or image data files --- dataset files, if
-    redistribution is permitted
--   `README.md` --- project documentation
-
-## Dataset License
-
-Check the original Kaggle dataset's license and terms before including
-dataset files in this repository.
 
 ## Future Improvements
 
